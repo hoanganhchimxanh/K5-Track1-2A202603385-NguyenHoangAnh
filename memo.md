@@ -36,18 +36,26 @@ Bước 1:
 | 10 | Google Blog (chính thức) | 100 things we announced at I/O 2026 | <https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/> |
 | 11 | Google Flow Help (chính thức) | Flow models & supported features | <https://support.google.com/flow/answer/16352836> |
 | 12 | veo3ai.io (bên thứ ba) | Veo 3.1 Fast/Quality rời Flow ngày 5/12/2026, 10/11/2026 | <https://www.veo3ai.io/blog/google-flow-veo-3-1-retired> |
+| 13 | Trustpilot (review người dùng) | Đánh giá thực tế của người dùng về Google Flow (credits, chất lượng ảnh/video) | <https://www.trustpilot.com/review/flow.google.com> |
 
 Bước 2:
-JTBD và bốn lực:
-JTBD: Khi muốn tạo ảnh hoặc video AI, tôi muốn chúng phải có khả năng tạo theo lô số lượng nhiều để có thể lọc và lấy ảnh tốt nhất. Trước đây tôi luôn phải làm việc trên những trang web như ChatGPT hay Grok, chúng chỉ tạo được ít ảnh mỗi lượt, và không được tối ưu phần tùy chỉnh chất lượng, thời lượng hay kích cỡ của hình ảnh/video. Đồng thời nó cũng ảnh hưởng tới thời gian lọc lấy sản phẩm tốt nhất.
+# JTBD và bốn lực
 
-Đẩy: Số lượng ít, tùy chỉnh thông số thông qua prompt. Chỉ tạo được ảnh, muốn có video phải nâng cấp gói.
-Kéo: Cho phép tùy chỉnh thông số đầu ra (kích thước, số lượng, chất lượng tải về, etc) mà không phải prompt và model được chọn dành riêng cho việc tạo ảnh/video.
-Thói quen: Gần như không có, chỉ dùng vì nó là lựa chọn duy nhất.
-Nỗi lo: Lượng credits sử dụng và chất lượng đầu ra (đặc biệt là ở gói miễn phí và chọn tạo video)
+| Hạng mục | Nội dung |
+| --- | --- |
+| **JTBD chính** | *"Khi cần tạo hình ảnh hoặc video minh họa mà chưa chắc phương án nào ưng ý nhất, tôi muốn sinh ra hàng loạt biến thể cùng lúc với kích cỡ, thời lượng và chất lượng đầu ra được thiết lập sẵn, để nhanh chóng sàng lọc và lấy được sản phẩm tốt nhất thay vì mất thời gian thử lại từng lượt."* |
+| **Cách làm trước đây** | Làm việc trên các trang chatbot đa năng như **ChatGPT** hoặc **Grok**: mỗi lượt chỉ tạo được rất ít ảnh, không tối ưu sẵn bộ chỉnh chất lượng, thời lượng hay kích cỡ (phải mô tả thủ công qua prompt), và muốn tạo video thường phải nâng cấp gói — làm kéo dài đáng kể thời gian lọc lấy sản phẩm tốt nhất *(trải nghiệm cá nhân khi dùng thử)*. |
 
-Lực lớn nhất: Lực kéo
-https://www.trustpilot.com/review/flow.google.com
+## Bốn lực chuyển đổi
+
+| Lực | Câu hỏi cốt lõi | Phân tích trên Google Flow | Cơ sở / Nguồn |
+| --- | --- | --- | --- |
+| **Đẩy** | Cách cũ có điều gì phiền? | Số lượng tạo mỗi lượt ít; phải tùy chỉnh thông số đầu ra thông qua câu chữ trong prompt; bản miễn phí chỉ tạo được ảnh, muốn có video phải nâng cấp gói trả phí. | Trải nghiệm cá nhân trên ChatGPT, Grok |
+| **Kéo** | Sản phẩm này hút người dùng ở điểm nào? | Cho phép tùy chỉnh trực tiếp thông số đầu ra trên giao diện (số lượng tạo theo lô, kích thước/tỷ lệ khung hình, thời lượng, chất lượng tải về) mà không cần gõ vào prompt; các model được thiết kế chuyên biệt cho việc tạo ảnh và video (Nano Banana 2 miễn credit tạo ảnh, model Veo cho tạo video). | Trải nghiệm dùng thử; [[6]](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026) [[7]](https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/) [[11]](https://support.google.com/flow/answer/16352836) |
+| **Thói quen** | Điều gì giữ người dùng ở cách cũ? | Gần như không có — trước đây chỉ dùng các công cụ cũ vì đó là lựa chọn sẵn có duy nhất, chưa có dữ liệu hay quy trình khóa chặt giữ chân. | Trải nghiệm cá nhân |
+| **Nỗi lo** | Người dùng lo gì khi đổi sang sản phẩm này? | Lo ngại về lượng **credits** tiêu hao nhanh và **chất lượng đầu ra** chưa ổn định — đặc biệt khi dùng ở gói miễn phí và khi chọn tạo video. | [[11]](https://support.google.com/flow/answer/16352836) [[13]](https://www.trustpilot.com/review/flow.google.com) |
+
+> **Lực mạnh nhất — Lực kéo:** Lực kéo là lực mạnh nhất vì thói quen giữ chân ở công cụ cũ gần như bằng không, trong khi khả năng tùy chỉnh thông số trực quan, tạo hàng loạt theo lô và dùng model chuyên biệt của Google Flow giải quyết trực tiếp bài toán rút ngắn thời gian sàng lọc sản phẩm tốt nhất, đủ lớn để vượt qua nỗi lo tốn credits ở mảng video và kéo người dùng chuyển sang ngay.
 
 
 Bước 3:
@@ -82,7 +90,7 @@ Bước 4: Dự đoán:
 
 Bước 5: AI Log:
 ở bước 0, tôi tự chọn
-ở bước 1, tôi cho timeline, AI ghi link và thời gian chính xác hơn.
+ở bước 1, tôi cho timeline, AI ghi link và thời gian chính xác hơn (+ AI tìm thêm timeline nổi bật trong năm 2026)
 ở bước 2, AI giải thích thêm về lực mạnh nhất, còn lại tôi viết
 ở bước 3
 ở bước 4
